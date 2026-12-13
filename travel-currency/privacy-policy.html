@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy — Travel Currency</title>
+  <style>
+    body { font-family: Georgia, serif; max-width: 42rem; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.5; color: #151d1b; background: #f4fbf8; }
+    h1, h2 { font-family: Inter, Helvetica, sans-serif; }
+    a { color: #0b6b5e; }
+  </style>
+</head>
+<body>
+  <h1>Privacy policy</h1>
+  <p>Travel Currency is made by Silicon Cybernetics (<a href="https://siliconcybernetics.com">siliconcybernetics.com</a>). This policy describes version 0.6.0 of the Android app <code>com.siliconcybernetics.travelcurrency</code>. It was last updated on 13 December 2026.</p>
+
+  <h2>What the app is for</h2>
+  <p>The app converts a local price into your home currency, including from a home-screen widget and from text you select in another app. It does not create an account, show ads, or include an analytics or crash-reporting SDK.</p>
+
+  <h2>Data that stays on your phone</h2>
+  <p>Home currency, local currency, the amount you typed, cheat-sheet edits, widget appearance, and the last downloaded exchange rates are stored in app-private storage on the device (Android DataStore and widget preferences). Uninstalling the app deletes that data. Android backup, if you have it turned on for this phone, may include those settings in your own Google account backup. Silicon Cybernetics does not receive that backup.</p>
+
+  <h2>Network requests</h2>
+  <p>The only servers the app contacts for its own features are:</p>
+  <ul>
+    <li><a href="https://open.er-api.com/v6/latest/USD">open.er-api.com</a> — the Exchange Rate API, to download public exchange rates (no API key, no account).</li>
+    <li><a href="https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.min.json">cdn.jsdelivr.net</a> — a fallback copy of the fawazahmed0 currency-api, used only if the first source does not respond.</li>
+  </ul>
+  <p>Those requests send a fixed user agent naming the app. They do not send your name, account, advertising ID, the amount you typed, or the text you selected. Rates are cached on the phone so the converter works offline.</p>
+  <p>If you tap a credit or the “Made by Silicon Cybernetics” link, the phone’s browser opens that page. That is a normal browser visit, not a request made by the converter.</p>
+
+  <h2>Location</h2>
+  <p>By default the app reads the mobile-network country and, if that is empty, the SIM country. Those are two-letter country codes from Android telephony. The app does not read your phone number.</p>
+  <p>Approximate location is off until you turn on “Use approximate location” in Settings. If you do, and the network country is unknown, the app reads the last known coarse location and asks Android’s geocoder for the country only. The coordinates are not saved by the app. On current Android versions the system geocoder may send that location to Google to answer the request. Silicon Cybernetics does not receive the coordinates.</p>
+
+  <h2>Text you select</h2>
+  <p>“Convert” in the text-selection menu reads the text you chose, on the phone, to find a price. That text is not uploaded. The app does not replace the original text.</p>
+
+  <h2>Notifications</h2>
+  <p>“Show on lock screen” is off until you turn it on. On Android 13 and later the system asks for notification permission at that moment. The notification is created on the phone. There is no push service and no device token sent to Silicon Cybernetics.</p>
+
+  <h2>What we do not do</h2>
+  <p>No accounts, no ads, no advertising ID, no analytics, no sale of data, and no sharing of your data with data brokers.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="https://siliconcybernetics.com">siliconcybernetics.com</a>.</p>
+</body>
+</html>
